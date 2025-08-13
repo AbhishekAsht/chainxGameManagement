@@ -1,0 +1,55 @@
+INFO: 2025/08/13 17:48:33 logger.go:31: Change stream service started successfully
+INFO: 2025/08/13 17:48:34 logger.go:31: Server running on port 8080
+INFO: 2025/08/13 17:50:05 logger.go:31: client_ip ::1 method POST status_code 404 body_size -1 path /api/v1/user/login latency 2.3091ms error 
+INFO: 2025/08/13 17:50:09 logger.go:31: client_ip ::1 method POST status_code 404 body_size -1 path /api/v1/user/login latency 936.1µs error 
+INFO: 2025/08/13 17:52:15 logger.go:31: client_ip ::1 method POST status_code 404 body_size -1 path /api/v1/user/login latency 1.9262ms error 
+INFO: 2025/08/13 17:52:17 logger.go:31: client_ip ::1 method POST status_code 404 body_size -1 path /api/v1/user/login latency 0s error 
+INFO: 2025/08/13 17:52:19 logger.go:31: client_ip ::1 method POST status_code 404 body_size -1 path /api/v1/user/login latency 0s error 
+INFO: 2025/08/13 17:52:23 logger.go:31: Shutting down server...
+INFO: 2025/08/13 17:52:23 logger.go:31: Server exited properly
+INFO: 2025/08/13 17:53:16 logger.go:31: Change stream service started successfully
+INFO: 2025/08/13 17:53:16 logger.go:31: Server running on port 8080
+INFO: 2025/08/13 18:01:22 logger.go:31: client_ip ::1 method POST status_code 404 body_size -1 path /api/v1/games/tictactoe/record/tictactoe latency 0s error 
+INFO: 2025/08/13 18:01:24 logger.go:31: client_ip ::1 method POST status_code 404 body_size -1 path /api/v1/games/tictactoe/record/tictactoe latency 0s error 
+INFO: 2025/08/13 18:01:26 logger.go:31: client_ip ::1 method POST status_code 404 body_size -1 path /api/v1/games/tictactoe/record/tictactoe latency 0s error 
+INFO: 2025/08/13 18:03:27 logger.go:31: client_ip ::1 method POST status_code 500 body_size 24 path /api/v1/games/:tictactoe/record latency 0s error 
+INFO: 2025/08/13 18:03:32 logger.go:31: client_ip ::1 method POST status_code 500 body_size 24 path /api/v1/games/:tictactoe/record latency 0s error 
+INFO: 2025/08/13 18:03:37 logger.go:31: client_ip ::1 method POST status_code 500 body_size 24 path /api/v1/games/:tictactoe/record latency 854.6µs error 
+INFO: 2025/08/13 18:04:50 logger.go:31: client_ip ::1 method POST status_code 500 body_size 24 path /api/v1/games/:tictactoe/record latency 0s error 
+INFO: 2025/08/13 18:04:52 logger.go:31: client_ip ::1 method POST status_code 500 body_size 24 path /api/v1/games/:tictactoe/record latency 0s error 
+INFO: 2025/08/13 18:04:53 logger.go:31: client_ip ::1 method POST status_code 500 body_size 24 path /api/v1/games/:tictactoe/record latency 826.7µs error 
+INFO: 2025/08/13 18:04:54 logger.go:31: client_ip ::1 method POST status_code 500 body_size 24 path /api/v1/games/:tictactoe/record latency 726.1µs error 
+INFO: 2025/08/13 18:04:55 logger.go:31: client_ip ::1 method POST status_code 500 body_size 24 path /api/v1/games/:tictactoe/record latency 992.2µs error 
+INFO: 2025/08/13 18:04:56 logger.go:31: client_ip ::1 method POST status_code 500 body_size 24 path /api/v1/games/:tictactoe/record latency 0s error 
+INFO: 2025/08/13 18:19:30 logger.go:31: Shutting down server...
+INFO: 2025/08/13 18:19:30 logger.go:31: Server exited properly
+INFO: 2025/08/13 18:19:40 logger.go:31: Change stream service started successfully
+INFO: 2025/08/13 18:19:41 logger.go:31: Server running on port 8080
+INFO: 2025/08/13 18:20:09 logger.go:31: client_ip ::1 method POST status_code 500 body_size 24 path /api/v1/games/:tictactoe/record latency 1.9994ms error 
+INFO: 2025/08/13 18:20:11 logger.go:31: client_ip ::1 method POST status_code 500 body_size 24 path /api/v1/games/:tictactoe/record latency 0s error 
+INFO: 2025/08/13 18:20:13 logger.go:31: client_ip ::1 method POST status_code 500 body_size 24 path /api/v1/games/:tictactoe/record latency 0s error 
+INFO: 2025/08/13 18:20:29 logger.go:31: client_ip ::1 method POST status_code 500 body_size 24 path /api/v1/games/:tictactoe/record latency 0s error 
+INFO: 2025/08/13 18:21:05 logger.go:31: client_ip ::1 method POST status_code 500 body_size 24 path /api/v1/games/:tictactoe/record latency 989.1µs error 
+INFO: 2025/08/13 18:21:16 logger.go:31: Shutting down server...
+INFO: 2025/08/13 18:21:16 logger.go:31: Server exited properly
+INFO: 2025/08/13 18:23:11 logger.go:31: Change stream service started successfully
+INFO: 2025/08/13 18:23:11 logger.go:31: Server running on port 8080
+INFO: 2025/08/13 18:24:15 logger.go:31: client_ip ::1 method POST status_code 500 body_size 24 path /api/v1/games/:tictactoe/record latency 40.0276929s error 
+INFO: 2025/08/13 18:31:15 logger.go:31: Change stream service started successfully
+INFO: 2025/08/13 18:31:15 logger.go:31: Server running on port 8080
+INFO: 2025/08/13 18:32:00 logger.go:31: client_ip ::1 method POST status_code 200 body_size 47 path /api/v1/games/:tictactoe/record latency 86.9916ms error 
+INFO: 2025/08/13 18:32:18 logger.go:31: client_ip ::1 method POST status_code 200 body_size 47 path /api/v1/games/:tictactoe/record latency 36.3117ms error 
+INFO: 2025/08/13 18:36:52 logger.go:31: Change stream service started successfully
+INFO: 2025/08/13 18:36:53 logger.go:31: Server running on port 8080
+INFO: 2025/08/13 18:37:13 logger.go:31: Change stream service started successfully
+INFO: 2025/08/13 18:37:14 logger.go:31: Server running on port 8080
+INFO: 2025/08/13 18:37:39 logger.go:31: Shutting down server...
+INFO: 2025/08/13 18:37:39 logger.go:31: Server exited properly
+INFO: 2025/08/13 18:40:32 logger.go:31: Change stream service started successfully
+INFO: 2025/08/13 18:40:32 logger.go:31: Server running on port 8080
+INFO: 2025/08/13 18:41:47 logger.go:31: Shutting down server...
+INFO: 2025/08/13 18:41:47 logger.go:31: Server exited properly
+INFO: 2025/08/13 18:41:51 logger.go:31: Change stream service started successfully
+INFO: 2025/08/13 18:41:52 logger.go:31: Server running on port 8080
+INFO: 2025/08/13 18:42:27 logger.go:31: Shutting down server...
+INFO: 2025/08/13 18:42:27 logger.go:31: Server exited properly
